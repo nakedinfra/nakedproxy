@@ -1,0 +1,5 @@
+build/
+vendor/nakedcore
+*.o
+*.ali
+*.bexch
