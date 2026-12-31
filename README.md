@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/logo.svg" alt="NakedProxy logo" width="128" height="128" />
+</p>
+
 # NakedProxy
 
 Zero-OS, SPARK-safe bare-metal **TLS 1.3 + HTTP/1.1 Upgrade + per-connection supervisor** edge layer built on [`nakedcore`](https://github.com/naughtcrash/nakedcore) and `SPARKNaCl`.
